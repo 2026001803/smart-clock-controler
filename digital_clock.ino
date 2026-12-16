@@ -12,8 +12,8 @@
 
 // Wi-Fi and weather settings. Do not publish these credentials.
 const char* WIFI_SSID = "..";
-const char* WIFI_PASSWORD = "00000000";
-const char* OWM_API_KEY = "796ea15c4d7ccffaa84bce21bb37d06f";
+const char* WIFI_PASSWORD = "403CLASS";
+const char* OWM_API_KEY = "403CLASS";
 const char* DEFAULT_CITY = "월계동 (노원구)";
 const char* WOLGYE_LAT = "37.6298479";
 const char* WOLGYE_LON = "127.0541062";
