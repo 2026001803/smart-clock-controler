@@ -1,5 +1,6 @@
 # 스마트 디지털 시계 웹사이트 접속
 동작영상 : https://www.youtube.com/watch?si=HOHIY5EWAIZHcj8w&v=PLlxTMgWaoM&feature=youtu.be
+동작 웹사이트 : LCD에 연결된 와이파이 IP를 인터넷에 입력 후 접속 및 동작 http://IP번호입력/
 ## GitHub에 포함할 파일
 
 ESP8266에 업로드할 때 아래 두 파일은 같은 Arduino 스케치 폴더에 있어야 합니다.
